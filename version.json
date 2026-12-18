@@ -1,8 +1,8 @@
 {
-  "pc_version": "1.1.0",
-  "pc_url": "https://github.com/la2xaoc/GraficSvitla/releases/latest",
-  "android_version_code": 5,
-  "android_version": "1.4",
-  "android_url": "https://github.com/la2xaoc/GraficSvitla/releases/latest",
-  "notes": "Вбудована перевірка оновлень: кнопка «Оновити» та сповіщення, коли виходить нова версія."
+  "pc_version": "1.2.0",
+  "pc_url": "https://t.me/Graficsvitlo",
+  "android_version_code": 6,
+  "android_version": "1.5",
+  "android_url": "https://t.me/Graficsvitlo",
+  "notes": "Додано кнопку «Оновлення» для переходу в Telegram-канал оновлень."
 }
