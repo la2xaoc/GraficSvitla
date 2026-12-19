@@ -1,8 +1,8 @@
 {
-  "pc_version": "2.0.0",
-  "pc_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.0/GraficSvitla-Windows-v2.0.zip",
-  "android_version_code": 7,
-  "android_version": "2.0",
-  "android_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.0/GraficSvitla-Android-v2.0.apk",
-  "notes": "v2.0: кілька адрес одночасно (Дім/Робота/Батьки) з окремими віджетами, 5 тем оформлення (GTA 6, Мінімал, Прозорий AMOLED, Cyberpunk, Океан), власні рингтони та авто-гібернація/сон ПК перед відключенням."
+  "pc_version": "2.1.0",
+  "pc_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.1/GraficSvitla-Windows-v2.1.zip",
+  "android_version_code": 8,
+  "android_version_name": "2.1",
+  "android_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.1/GraficSvitla-Android-v2.1.apk",
+  "notes": "3 аніме-теми (Зоряне небо, Зоряний сад, Тіньовий монарх), анімована аватарка + свічка/блискавка та аніме-звуки"
 }
