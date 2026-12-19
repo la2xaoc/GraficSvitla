@@ -1,8 +1,8 @@
 {
-  "pc_version": "1.2.0",
+  "pc_version": "2.0.0",
   "pc_url": "https://t.me/Graficsvitlo",
-  "android_version_code": 6,
-  "android_version": "1.5",
+  "android_version_code": 7,
+  "android_version": "2.0",
   "android_url": "https://t.me/Graficsvitlo",
-  "notes": "Додано кнопку «Оновлення» для переходу в Telegram-канал оновлень."
+  "notes": "v2.0: кілька адрес одночасно (Дім/Робота/Батьки) з окремими віджетами, 5 тем оформлення (GTA 6, Мінімал, Прозорий AMOLED, Cyberpunk, Океан), власні рингтони та авто-гібернація/сон ПК перед відключенням."
 }
