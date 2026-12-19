@@ -1,8 +1,9 @@
 {
-  "pc_version": "2.1.0",
-  "pc_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.1/GraficSvitla-Windows-v2.1.zip",
-  "android_version_code": 8,
-  "android_version_name": "2.1",
-  "android_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.1/GraficSvitla-Android-v2.1.apk",
-  "notes": "3 аніме-теми (Зоряне небо, Зоряний сад, Тіньовий монарх), анімована аватарка + свічка/блискавка та аніме-звуки"
+  "pc_version": "2.2.0",
+  "pc_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.2/GraficSvitla-Windows-v2.2.zip",
+  "android_version_code": 9,
+  "android_version": "2.2",
+  "android_version_name": "2.2",
+  "android_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.2/GraficSvitla-Android-v2.2.apk",
+  "notes": "Аватарка тільки в аніме-темах, розтягування й масштабування віджета (ПК та Android), анонімна статистика"
 }

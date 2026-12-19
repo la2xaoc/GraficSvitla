@@ -1,16 +1,15 @@
-# ⚡ Графік Світла v2.1 — Windows та Android
+# ⚡ Графік Світла v2.2 — Windows та Android
 
 Портативний віджет графіка відключень світла по всіх областях України з автооновленням кожні 2 хвилини.
 
-## 📥 Завантажити останню версію (v2.1)
-- **Windows (x64, 7/8/10/11):** [GraficSvitla-Windows-v2.1.zip](https://github.com/la2xaoc/GraficSvitla/releases/download/v2.1/GraficSvitla-Windows-v2.1.zip)
-- **Android (8.0+):** [GraficSvitla-Android-v2.1.apk](https://github.com/la2xaoc/GraficSvitla/releases/download/v2.1/GraficSvitla-Android-v2.1.apk)
+## 📥 Завантажити останню версію (v2.2)
+- **Windows (x64, 7/8/10/11):** [GraficSvitla-Windows-v2.2.zip](https://github.com/la2xaoc/GraficSvitla/releases/download/v2.2/GraficSvitla-Windows-v2.2.zip)
+- **Android (8.0+):** [GraficSvitla-Android-v2.2.apk](https://github.com/la2xaoc/GraficSvitla/releases/download/v2.2/GraficSvitla-Android-v2.2.apk)
 
-## 🆕 Що нового у v2.1
-- **3 нові аніме-теми з живим фоном:** Зоряне небо (зірки й пастельні хмари), Зоряний сад (підвішені золоті зірочки), Тіньовий монарх (синя аура, іскри й клинок)
-- **Реактивна анімована аватарка** (світло є ⚡ / за 15 хв ⚠️ / без світла з ліхтариком 🕯️) + перемикач у налаштуваннях
-- **Динамічна іконка статусу:** блискавка ⚡ змінюється на мерехтливу свічку 🕯️ під час відключення (у вікні, віджетах і треї Windows)
-- **Вбудований пресет аніме-звуків** (дзвіночок за 15 хв, левелап на плюс, спад на мінус)
+## 🆕 Що нового у v2.2
+- **Аніме-аватарка тільки в аніме-темах** (у класичних темах чистий інтерфейс без аватарки)
+- **Повноцінне розтягування й масштабування віджета** на Android (розширюється й збільшується при зміні розміру) та Windows (перетягування правого краю + вибір масштабу 85%–180%)
+- **3 живі аніме-теми**, іконка **блискавка ⚡ ↔ свічка 🕯️**, вбудовані **аніме-звуки**
 
-📢 Канал оновлень: [@Graficsvitlo](https://t.me/Graficsvitlo)
+📢 Канал оновлень: [@Graficsvitlo](https://t.me/Graficsvitlo) · 🤖 Бот: [@Graficsvitlobot](https://t.me/Graficsvitlobot)
 💬 Зв'язатися: [@Drenng](https://t.me/Drenng)
