@@ -1,9 +1,9 @@
 {
-  "pc_version": "2.3.0",
-  "pc_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.4/GraficSvitla-Windows-v2.3.zip",
-  "android_version_code": 11,
-  "android_version": "2.4",
-  "android_version_name": "2.4",
-  "android_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.4/GraficSvitla-Android-v2.4.apk",
+  "pc_version": "2.3.1",
+  "pc_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.5/GraficSvitla-Windows-v2.3.1.zip",
+  "android_version_code": 12,
+  "android_version": "2.5",
+  "android_version_name": "2.5",
+  "android_url": "https://github.com/la2xaoc/GraficSvitla/releases/download/v2.5/GraficSvitla-Android-v2.5.apk",
   "notes": "Android: повноцінне розтягування віджета вниз — при збільшенні висоти розкривається велика 2-рядна картка зі статусом, аватаркою й великими годинами"
 }
